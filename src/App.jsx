@@ -12,6 +12,7 @@ import About from './Components/About'
 import Advertise from './Components/Advertise'
 import Cards from './Components/Cards'
 import Cart from './Cart'
+import { ToastContainer } from 'react-toastify'
 
 
 function App() {
@@ -56,7 +57,7 @@ console.log(section)
 
 
 <Advertise></Advertise>
-        
+         <ToastContainer></ToastContainer>
     </>
   )
 }

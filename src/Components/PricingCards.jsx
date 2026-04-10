@@ -4,14 +4,19 @@
 
 import { Check } from 'lucide-react';
 import React, { useEffect, useState } from 'react';
+import { toast } from 'react-toastify';
 
 const PricingCards = ({ cartItems, setCartItems }) => {
     const [cards, setCards] = useState([]);
 const addItem=(item)=>{
+ 
   if(!cartItems.includes(item)){
     setCartItems([...cartItems,item])
-  }
+ toast.success(`${item.name} added to cart!`, {
+  position: "bottom-right"
 
+  })
+  }
 }
     useEffect(() => {
         fetch('plans.json')
@@ -65,6 +70,6 @@ const addItem=(item)=>{
             })}
         </div>
     );
-};
+}
 
 export default PricingCards;

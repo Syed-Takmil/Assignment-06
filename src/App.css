@@ -6,3 +6,4 @@
   font-family: "Manrope", sans-serif;
   font-optical-sizing: auto;
 }
+@import 'react-toastify/dist/ReactToastify.css';

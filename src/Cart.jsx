@@ -5,14 +5,31 @@
 
 
 import { ShoppingCart } from 'lucide-react';
-import React from 'react';
+import React, { useState } from 'react';
+import { toast } from 'react-toastify';
 
 const Cart = ({cartItems,setCartItems}) => {
-    const handleCheckOut=()=>{
-setCartItems([])
-    }
+    const [loading, setLoading] = useState(false);
+  const handleCheckOut = () => {
+  setLoading(true);
+
+  setTimeout(() => {
+    setCartItems([]);
+    setLoading(false);
+    toast('CheckOut done',{
+        position:'bottom-right'
+    })
+
+  }, 2000); 
+};
     return (
         <>
+        {loading?(<div className='w-full h-96 flex justify-center items-center'>
+           <span className="loading loading-spinner text-warning"></span>
+        </div>      ):
+          
+
+        
         <div className='card bg-base-100 text-left border border-[#F2F2F2] w-11/12 mx-auto p-10 grid grid-cols-1 justify-items-center items-center gap-5 rounded-lg
         shadow-sm
          my-4' >
@@ -49,6 +66,7 @@ setCartItems([])
             )}
           
         </div>
+}
         </>
     );
 };
