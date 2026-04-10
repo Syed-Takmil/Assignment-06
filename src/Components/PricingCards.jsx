@@ -1,11 +1,18 @@
 
 
+
+
 import { Check } from 'lucide-react';
 import React, { useEffect, useState } from 'react';
 
-const PricingCards = () => {
+const PricingCards = ({ cartItems, setCartItems }) => {
     const [cards, setCards] = useState([]);
+const addItem=(item)=>{
+  if(!cartItems.includes(item)){
+    setCartItems([...cartItems,item])
+  }
 
+}
     useEffect(() => {
         fetch('plans.json')
             .then(res => res.json())
@@ -19,7 +26,7 @@ const PricingCards = () => {
                 if (card.tag === 'Popular') {
                     tagColor = 'bg-indigo-100 text-purple-600';
                 } else if (card.tag === 'Best Seller') {
-                    tagColor = 'bg-brown-300';
+                    tagColor = 'bg-amber-100 text-amber-600';
                 } else if (card.tag === 'New') {
                     tagColor = 'bg-green-200 text-green-600 ';
                 }
@@ -47,7 +54,10 @@ const PricingCards = () => {
                                     </li>
                                 ))}
                             </ul>
-                            <button className="btn btn-primary w-full rounded-full
+                            <button
+                            onClick={()=>
+                                addItem(card)
+                            } className="btn btn-primary w-full rounded-full
                             bg-linear-to-r   from-[#9514FA] to-[#4F39F6]">Buy Now</button>
                         </div>
                     </div>
