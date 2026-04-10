@@ -11,7 +11,7 @@ const PricingCards = () => {
     }, []);
 
     return (
-        <div className='grid grid-cols-3 gap-3 m-3 p-4'>
+        <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7  p-5 w-11/12 mx-auto'>
             {cards.map(card => {
                 let tagColor = 'bg-gray-200'; 
                 if (card.tag === 'Popular') {
@@ -24,8 +24,8 @@ const PricingCards = () => {
 
                 // 2. Return the JSX
                 return (
-                    <div key={card.id} className="card bg-base-200 shadow-xl">
-                        <div className="card-body">
+                    <div key={card.id} className="card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl p-2  bg-base-100 shadow-lg border border-gray-200">
+                        <div className="card-body grid gap-3">
                             <div className='flex items-center justify-between'>
                                 <p className='rounded-full max-w-fit btn btn-lg p-3'>{card.icon}</p>
                                 
@@ -35,7 +35,8 @@ const PricingCards = () => {
                             
                             <h2 className="card-title">{card.name}</h2>
                             <p>{card.description}</p>
-                            <p className="text-3xl font-bold">${card.price.toFixed(2)}/{card.period}</p>
+                            <p className="text-3xl font-bold">${card.price.toFixed(2)}/ <span className='text-gray-400'>{card.period}</span>
+                            </p>
                             
                             <ul>
                                 {card.features.map((feature, index) => (
@@ -44,7 +45,8 @@ const PricingCards = () => {
                                     </li>
                                 ))}
                             </ul>
-                            <button className="btn btn-primary w-full rounded-full">Buy Now</button>
+                            <button className="btn btn-primary w-full rounded-full
+                            bg-gradient-to-r   from-[#9514FA] to-[#4F39F6]">Buy Now</button>
                         </div>
                     </div>
                 );

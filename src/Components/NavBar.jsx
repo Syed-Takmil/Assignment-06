@@ -51,7 +51,7 @@ const handleMenuClick = () => {
     return (
         <div>
             
-            <div className="navbar bg-base-100 shadow-sm p-5 flex justify-between">
+            <div className="w-full navbar bg-base-100 shadow-sm p-5 flex justify-between">
 
   <div className="flex relative justify-center items-center ">
      <span className=' btn btn-ghost  md:hidden'>
@@ -64,7 +64,7 @@ const handleMenuClick = () => {
                     {links}
                 </div>
             )}
-    <a className=" font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-[#9514FA] via-[#4F39F6] to-pink-500
+    <a href='./home' className=" font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-[#9514FA] via-[#4F39F6] to-pink-500
  text-3xl ">DigiTools</a>
   </div>
 
