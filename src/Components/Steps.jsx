@@ -18,7 +18,7 @@ const Steps = () => {
                 {/* Card-01 */}
                 <div className="card w-full transition-all duration-400 hover:-translate-y-2 hover:shadow-2xl shadow-xl p-4 grid items-center  justify-center">
                     <div className="card-body  p-4 grid justify-center items-center gap-4 ">
-                            <div className=' bg-gradient-to-r  from-[#4F39F6] to-[#9514FA] font-semibold  rounded-full p-3 w-fit text-white ml-80 md:ml-60'>01</div>
+                            <div className=' bg-linear-to-r  from-[#4F39F6] to-[#9514FA] font-semibold  rounded-full p-3 w-fit text-white ml-80 md:ml-60'>01</div>
                       <span className='rounded-full bg-purple-200 p-3 w-fit mx-auto grid items-center  justify-center'>  <img className='w-fit
                       grid items-center  justify-center' src={User} alt="User" /></span>
                         <h2 className="font-bold text-2xl ">Create Account</h2>
@@ -27,9 +27,9 @@ const Steps = () => {
                 </div>
                 {/* Card-02 */}
                 <div className="card shadow-xl p-4 text-center grid items-center  justify-center
-                transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
                     <div className="card-body p-4 grid justify-center items-center gap-4">
-                            <div className='  bg-gradient-to-r  from-[#4F39F6] to-[#9514FA] font-semibold  rounded-full p-3 w-fit text-white ml-80 md:ml-60'>02</div>
+                            <div className='  bg-linear-to-r  from-[#4F39F6] to-[#9514FA] font-semibold  rounded-full p-3 w-fit text-white ml-80 md:ml-60'>02</div>
                         
                        <span  className='rounded-full bg-purple-200 p-3 w-fit  mx-auto grid items-center  justify-center'>
                          <img className='w-fit
@@ -41,9 +41,9 @@ const Steps = () => {
                 </div>
                 {/* Card-03 */}
                 <div className="card shadow-xl pb-10 p-5 text-center grid items-center  justify-center
-                transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
                     <div className="card-body p-4 grid justify-center items-center gap-4">
-                        <div className=' bg-gradient-to-r  from-[#4F39F6] to-[#9514FA] font-semibold  rounded-full p-3 w-fit text-white ml-80 md:ml-60'>03</div>
+                        <div className=' bg-linear-to-r  from-[#4F39F6] to-[#9514FA] font-semibold  rounded-full p-3 w-fit text-white ml-80 md:ml-60'>03</div>
                         <span className='rounded-full  bg-purple-200 p-3 w-fit  mx-auto grid justify-items-center items-center  justify-center'>
                             <img className='w-fit
                       grid items-center  justify-center' src={rocket} alt="Rocket" />

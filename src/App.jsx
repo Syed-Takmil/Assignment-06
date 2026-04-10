@@ -8,12 +8,16 @@ import NavBar from './Components/NavBar'
 import Banner from './Components/Banner'
 import PricingCards from './Components/PricingCards'
 import Steps from './Components/Steps'
+import About from './Components/About'
+import Advertise from './Components/Advertise'
+import Cards from './Components/Cards'
 
 
 function App() {
   const [section,setSection]=useState('Products')
  const handleToggle=(sectionName)=>{
 setSection(sectionName);
+console.log(section)
  }
 
   return (
@@ -21,22 +25,7 @@ setSection(sectionName);
       
 <NavBar></NavBar>
 <Banner></Banner>
-<div className='bg-linear-to-r w-full from-[#4F39F6] to-[#9514FA] grid gap-5 grid-cols-1 px-20 py-15 justify-center items-center text-center md:grid-cols-3  mb-15 md:mb-25 lg:mb-30 text-[#FFFF]'>
-  <div className='border-r'>
-    <h2 className='text-[#FFFFFF] font-extrabold text-[60px] '>  50K+</h2>
-    <p className='text-[24px] text-[#FFFFFF]/80 font-medium '> Active Users</p>
-
-  </div>
-  
-  <div className='border-r'>
-  <h2 className='text-[#FFFFFF] font-extrabold text-[60px] '>200+</h2>
-    <p className='text-[24px] text-[#FFFFFF]/80 font-medium '> Premium Tools</p>
-  </div>
-  <div >
-    <h2 className='text-[#FFFFFF] font-extrabold text-[60px] '>4.9</h2>
-    <p className='text-[24px] text-[#FFFFFF]/80 font-medium '>Rating</p>
-  </div>
-  </div>
+<About></About>
 
 <div className='text-center m-3'>
   <h2 className='text-[#101727] font-extrabold text-[48px]'>Premium Digital Tools</h2>
@@ -45,17 +34,24 @@ setSection(sectionName);
 <div className='flex justify-center items-center '>
 
 {/* Toggle Buttons */}
-  <button className='border-2 border-gray-200 p-0.5 bg-base-200 h-fit flex items-center rounded-full'>
-  <div onClick={handleToggle('Products')} className=' btn h-fit rounded-full p-4 bg-linear-to-r  from-[#4F39F6] to-[#9514FA] text-white'>Products</div>
-  <div onClick={handleToggle('Cart')} className=' rounded-full p-4'>Carts(0)</div>
+  <button className='border  border-gray-200 p-0.5 bg-base-200 h-fit flex items-center rounded-full'>
+  <div onClick={()=>{handleToggle('Products')}} className={` h-fit rounded-full p-4 border-0
+    ${(section === 'Products') ? 'bg-linear-to-r  from-[#4F39F6] to-[#9514FA] text-white' : ' text-gray-700'}`} >Products</div>
+  <div onClick={()=>{handleToggle('Cart')}} className={` h-fit rounded-full p-4 border-0
+    ${(section === 'Cart') ? 'bg-linear-to-r  from-[#4F39F6] to-[#9514FA] text-white' : ' text-gray-700'}`} >Carts(0)</div>
 </button>
 </div>
 <PricingCards></PricingCards>
 <Steps></Steps>
+<div className='text-center pb-15 lg:pb-30 mt-15 md:mt-25 lg:mt-30'>
+  <h2 className='font-extrabold text-[48px]'>Simple, Transparent Pricing</h2>
+<p className='text-[16px] mb-5 text-[#627382]'>Choose the plan that fits your needs. Upgrade or downgrade anytime.</p>
+<Cards></Cards>
+</div>
+<Advertise></Advertise>
         
     </>
   )
-
 }
 
 export default App

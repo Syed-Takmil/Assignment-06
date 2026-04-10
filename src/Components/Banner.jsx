@@ -5,6 +5,7 @@
 import React from 'react';
 import playBtn from '../Components/Assets/play.png';
 import banner from '../Components/Assets/banner.png';
+import dot from '../Components/Assets/dot.png';
 const Banner = () => {
     return (
         <>
@@ -15,7 +16,8 @@ const Banner = () => {
       className="max-w-sm rounded-lg shadow-2xl"
     />
     <div className='grid gap-4'>
-       <span className='w-fit  bg-linear-to-r from-[#4F39F6]\50 to-[#9514FA] p-2 rounded-full'>
+       <span className='w-fit flex justify-center items-center gap-2 bg-[#E1E7FF] p-3 rounded-full'>
+        <img src={dot} alt="" srcset="" />
          <button className='bg-linear-to-r  from-[#4F39F6] to-[#9514FA]  bg-clip-text text-transparent
       '>New: AI-Powered Tools Available</button>
        </span>
@@ -27,8 +29,8 @@ software—all in one place. Start creating faster today. <br />
 Explore Products
       </p>
     <div className='flex gap-3'>
-          <button className="btn btn-primary rounded-full p-3 bg-gradient-to-r  from-[#4F39F6] to-[#9514FA]">Explore Products</button>
-      <button className="btn btn-outline border-[#9514FA] rounded-full p-3 text-[#9514FA]"> <img src={playBtn} alt="" srcset="" /> Watch Demo</button>
+          <button className="btn btn-primary rounded-full p-3 bg-linear-to-r  from-[#4F39F6] to-[#9514FA]">Explore Products</button>
+      <button className="btn btn-outline border-[#9514FA] rounded-full p-3 text-[#9514FA]"> <img src={playBtn} alt=""  /> Watch Demo</button>
     </div>
 
     </div>

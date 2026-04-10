@@ -43,13 +43,13 @@ useEffect(() => {
 }, []);
 
 const links = navItems.map(item => <a key={item.id} href={item.path} className="btn btn-ghost">{item.name}</a>);
-console.log(navItems);
+// console.log(navItems);
 const handleMenuClick = () => {
     setIsMenuOpen(!isMenuOpen);
 
   } 
     return (
-        <div>
+        <div className='w-full'>
             
             <div className="w-full navbar bg-base-100 shadow-sm p-5 flex justify-between">
 
@@ -64,7 +64,7 @@ const handleMenuClick = () => {
                     {links}
                 </div>
             )}
-    <a href='./home' className=" font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-[#9514FA] via-[#4F39F6] to-pink-500
+    <a href='./home' className=" font-extrabold text-transparent bg-clip-text bg-linear-to-r from-[#9514FA] via-[#4F39F6] to-pink-500
  text-3xl ">DigiTools</a>
   </div>
 
@@ -74,15 +74,15 @@ const handleMenuClick = () => {
 
   <div className="flex gap-3">
     
-      <div  className="btn btn-ghost btn-circles">
+      <div  className="btn btn-ghost btn-circle">
         <div className="indicator">
           <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" /> </svg>
-          <span className="badge badge-sm indicator-item">0</span>
+          <span className="badge badge-sm indicator-item">0 {}</span>
         </div>
       
     </div>
 
-       <div className='btn btn-primary rounded-full p-5 text-white bg-gradient-to-r  from-[#4F39F6] to-[#9514FA]'>
+       <div className='btn btn-primary rounded-full p-5 text-white bg-linear-to-r  from-[#4F39F6] to-[#9514FA]'>
         Get Started
       </div>
   
