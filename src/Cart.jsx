@@ -30,13 +30,14 @@ const Cart = ({cartItems,setCartItems}) => {
           
 
         
-        <div className='card bg-base-100 text-left border border-[#F2F2F2] w-11/12 mx-auto p-10 grid grid-cols-1 justify-items-center items-center gap-5 rounded-lg
+        <div className=' bg-base-100 border-2 border-[#F2F2F2] w-11/12 mx-auto p-12 grid grid-cols-1  gap-5 rounded-lg
         shadow-sm
-         my-4' >
-                  <h2 className='card-title font-bold text-[24px]'>Your Cart</h2>
-            <span className='card-body'>
-          
-            </span>
+         my-6' >
+                
+                <div className='flex justify-start'>
+                      <h2 className='flex-1 justify-end text-left font-bold text-[24px]'>Your Cart</h2>
+                </div>
+           
             {cartItems.length > 0 ? (
                 <ul className='w-full grid gap-5'>
                     {cartItems.map((item, index) => (
