@@ -33,8 +33,9 @@ const Cart = ({cartItems,setCartItems}) => {
         <div className='card bg-base-100 text-left border border-[#F2F2F2] w-11/12 mx-auto p-10 grid grid-cols-1 justify-items-center items-center gap-5 rounded-lg
         shadow-sm
          my-4' >
+                  <h2 className='card-title font-bold text-[24px]'>Your Cart</h2>
             <span className='card-body'>
-                <h2 className='card-title font-bold text-[24px]'>Your Cart</h2>
+          
             </span>
             {cartItems.length > 0 ? (
                 <ul className='w-full grid gap-5'>
@@ -68,8 +69,8 @@ const Cart = ({cartItems,setCartItems}) => {
             ) : (
                 <div className='grid gap-4 p-4 justify-items-center items-center'>
                     <ShoppingCart size={208} color="#7b7bde" strokeWidth={1.5} />
-                    <p className='text-[#627382] text-[16px]'>
-                        Your cart is currently empty. Start adding items to your cart to see them here.</p>
+                    <p className='text-[#627382] text-[20px] font-medium text-center' >
+                        Your cart is currently empty. <br /> Start adding items to your cart to see them here.</p>
                 </div>
             )}
           

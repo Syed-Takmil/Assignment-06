@@ -5,6 +5,7 @@
 import { Check } from 'lucide-react';
 import React, { useEffect, useState } from 'react';
 import { toast } from 'react-toastify';
+import { ShoppingCart } from 'lucide-react';
 
 const PricingCards = ({ cartItems, setCartItems }) => {
     const [cards, setCards] = useState([]);
@@ -63,7 +64,11 @@ const addItem=(item)=>{
                             onClick={()=>
                                 addItem(card)
                             } className="btn btn-primary w-full rounded-full
-                            bg-linear-to-r   from-[#9514FA] to-[#4F39F6]">Buy Now</button>
+                            bg-linear-to-r   from-[#9514FA] to-[#4F39F6]">{(cartItems.find(item => item.id === card.id) ? <div className='flex gap-2 justify-center
+                            items-center'>Added to Cart
+                                <ShoppingCart size={20} color="#fff" strokeWidth={2.5} />
+                            </div> :
+                             'Buy Now')}</button>
                         </div>
                     </div>
                 );

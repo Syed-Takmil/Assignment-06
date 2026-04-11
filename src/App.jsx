@@ -13,6 +13,7 @@ import Advertise from './Components/Advertise'
 import Cards from './Components/Cards'
 import Cart from './Cart'
 import { ToastContainer } from 'react-toastify'
+import Footer from './Components/Footer'
 
 
 function App() {
@@ -28,7 +29,10 @@ console.log(section)
       
 <NavBar cartItems={cartItems}></NavBar>
 <Banner></Banner>
-<About></About>
+
+<main>
+
+  <About></About>
 
 <div className='text-center m-3'>
   <h2 className='text-[#101727] font-extrabold text-[48px]'>Premium Digital Tools</h2>
@@ -57,6 +61,8 @@ console.log(section)
 
 
 <Advertise></Advertise>
+</main>
+<Footer></Footer>
          <ToastContainer></ToastContainer>
     </>
   )
