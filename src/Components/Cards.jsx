@@ -25,7 +25,7 @@ const selectCard=(index)=>{
                 onClick={()=>{
 selectCard(index)
                 }}
-                 className={`p-3 shadow-lg border-gray-200 border relative rounded-xl cursor-pointer transition-all duration-300
+                 className={`p-3 shadow-lg border-gray-200 border relative rounded-xl cursor-pointer transition-all duration-200
         ${selected === index 
           ? "bg-linear-to-r   from-[#9514FA] to-[#4F39F6] text-white scale-107 shadow-2xl" 
           : "bg-base-100 hover:-translate-y-2 hover:shadow-2xl"}

@@ -25,7 +25,7 @@ const Cart = ({cartItems,setCartItems}) => {
     return (
         <>
         {loading?(<div className='w-full h-96 flex justify-center items-center'>
-           <span className="loading loading-spinner text-warning"></span>
+           <span className="loading loading-spinner loading-xl"></span>
         </div>      ):
           
 
@@ -52,16 +52,24 @@ const Cart = ({cartItems,setCartItems}) => {
                            </div>
             
                          </div>
-                          <button className='btn btn-link btn-error'>Remove</button>
+                          <button onClick={() => 
+                            {
+                                setCartItems(cartItems.filter(cartItem => cartItem !== item))
+                            toast.error(`${item.name} removed from cart!`, {
+                                position: "bottom-right"
+                            })
+                           } }
+                           className='btn btn-link btn-error'>Remove</button>
                         </li>
                     ))}
-                    Total: ${cartItems.reduce((total, item) => total + item.price, 0).toFixed(2)}
+                    Total: ${cartItems.reduce((total, item) => total + item.price, 0)}
                     <button onClick={handleCheckOut} className='btn btn-primary bg-linear-to-r from-[#4F39F6] to-[#9514FA] rounded-full w-full'>Proceed to Checkout</button>
                 </ul>
             ) : (
                 <div className='grid gap-4 p-4 justify-items-center items-center'>
                     <ShoppingCart size={208} color="#7b7bde" strokeWidth={1.5} />
-                    <p className='text-[#627382] text-[16px]'>Your cart is currently empty. Start adding items to your cart to see them here.</p>
+                    <p className='text-[#627382] text-[16px]'>
+                        Your cart is currently empty. Start adding items to your cart to see them here.</p>
                 </div>
             )}
           
