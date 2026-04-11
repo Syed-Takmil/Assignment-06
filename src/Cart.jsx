@@ -63,7 +63,12 @@ const Cart = ({cartItems,setCartItems}) => {
                            className='btn btn-link btn-error'>Remove</button>
                         </li>
                     ))}
-                    Total: ${cartItems.reduce((total, item) => total + item.price, 0)}
+                  <div className='flex justify-between text-[20px] items-center justify-items-center'>
+                      Total:
+                      <span className='font-bold text-[24px]'>
+                         ${cartItems.reduce((total, item) => total + item.price, 0)}
+                      </span>
+                  </div>
                     <button onClick={handleCheckOut} className='btn btn-primary bg-linear-to-r from-[#4F39F6] to-[#9514FA] rounded-full w-full'>Proceed to Checkout</button>
                 </ul>
             ) : (

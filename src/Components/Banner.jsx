@@ -13,7 +13,7 @@ const Banner = () => {
   <div className="hero-content flex-col lg:flex-row-reverse gap-x-25">
  <img
       src={banner}
-      className="max-w-sm rounded-lg shadow-2xl"
+      className="w-fit rounded-lg shadow-2xl"
     />
     <div className='grid gap-4'>
        <span className='w-fit flex justify-center items-center gap-2 bg-[#E1E7FF] p-3 rounded-full'>

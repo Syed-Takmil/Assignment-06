@@ -21,7 +21,7 @@ function App() {
   const [section,setSection]=useState('Products')
  const handleToggle=(sectionName)=>{
 setSection(sectionName);
-console.log(section)
+
  }
 
   return (
