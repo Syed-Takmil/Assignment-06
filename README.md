@@ -1,16 +1,36 @@
-# React + Vite
+#Project Name
+Digi Tools Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+#Project Description
 
-Currently, two official plugins are available:
+Digi Tools Platform is a modern web application where Users can explore different products, interact with pricing cards, and manage selected items through a dynamic cart system. The UI focuses on smooth interactions, responsive design, and a clean user experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+⚙️ Technologies Used
+React.js
+JavaScript (ES6+)
+Tailwind CSS
+DaisyUI
+React-Toastify (NPM Package)
+JSON (for product data)
 
-## React Compiler
+***Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Interactive Cards UI
+Product and pricing cards have hover animations
+Smooth transitions using Tailwind CSS
 
-## Expanding the ESLint configuration
+3.  Dynamic Cart System
+Clicking “Buy Now” adds items to cart
+Cart count updates dynamically
+Cart section displays all selected products
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+5. Section Toggle Functionality
+Users can switch between Products and Cart sections
+UI updates dynamically based on selection
+
+Includes structured layout with:
+i)Navbar
+ii)Hero section
+iii)Product section
+iv)Cart section
+v)Footer
